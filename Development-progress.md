@@ -1,6 +1,35 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code). 
 
+**18/11/2019**
+- Managed to fix issue with display of edit interfaces from chosen section on home view
+- Tested logic in most use cases
+- Started cleaning code for repository initial commit
+
+Issue(Potential)
+----------------
+- The logic works fine but skipping to the requested section without passing through the first section requires additional logic to avoid exhaustive clicks to get to get 'Done' even when they are on the last screen.
+
+**14/11/2019**
+- Work on designing section selection from first view( deciding which sections to present to the user to edit)
+- Added Reference add button ( Which is where the reference section will be hooked)
+- Modified some styles on the edit view to test functionality.
+
+Issues 
+------
+- Selected sections to edit would not appear as designed (needs re-thinking in logic) 
+
+**13/11/2019**
+- Co-relating Mockup with OOUI elements design
+- Starting the Logic on the choice of the sections to edit in Process Dialog
+- Creating gadget css file and testing styling functionality on installed Gadget
+ 
+issues
+------
+- Logic for switching screens with mode and sentinel values was a little complicated
+- Styling needs to be paid more attention to in order to get the necessary design
+- There is no element designed already in OOUI to handle the reference section. This needs to be probably re-designed(Added as TODO).
+
 **09/11/2019**
 - Re-iterating on building VE Gadgets
 - Testing Interfaces with OOui stack panels and VE on activate hook			
