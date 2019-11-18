@@ -1,4 +1,4 @@
-Following the same style as [https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar](in here), This page is to track development progress. 
+Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress. 
 
 **09/11/2019**
 - Re-iterating on building VE Gadgets
