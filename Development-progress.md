@@ -2,6 +2,15 @@ Following the same style as [in here](https://github.com/dbpedia/extraction-fram
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code). 
 
 **18/11/2019**
+- Designed and implemented reference section for edit interface
+- Added logic to force user to select at least one section
+- Cleaned some styling which distorted interface
+
+***Docs Read***
+[Visual Editor API Documentation](https://doc.wikimedia.org/VisualEditor/master/#!/api)
+------
+
+**18/11/2019**
 - Managed to fix issue with display of edit interfaces from chosen section on home view
 - Tested logic in most use cases
 - Started cleaning code for repository initial commit
