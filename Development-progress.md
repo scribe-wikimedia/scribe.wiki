@@ -16,7 +16,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 - Added Reference add button ( Which is where the reference section will be hooked)
 - Modified some styles on the edit view to test functionality.
 
-*** Issues *** 
+***Issues*** 
 - Selected sections to edit would not appear as designed (needs re-thinking in logic) 
 ----------------
 
