@@ -6,18 +6,19 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 - Tested logic in most use cases
 - Started cleaning code for repository initial commit
 
-Issue(Potential)
-----------------
+***Issue(Potential)***
+
 - The logic works fine but skipping to the requested section without passing through the first section requires additional logic to avoid exhaustive clicks to get to get 'Done' even when they are on the last screen.
+------------
 
 **14/11/2019**
 - Work on designing section selection from first view( deciding which sections to present to the user to edit)
 - Added Reference add button ( Which is where the reference section will be hooked)
 - Modified some styles on the edit view to test functionality.
 
-Issues 
-------
+*** Issues *** 
 - Selected sections to edit would not appear as designed (needs re-thinking in logic) 
+----------------
 
 **13/11/2019**
 - Co-relating Mockup with OOUI elements design
