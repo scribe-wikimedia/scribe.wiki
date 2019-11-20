@@ -1,6 +1,14 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code). 
 
+**20/11/2019**
+- Designed and implemented reference content section on the edit section interface
+- Merged all pull requests on master master branch
+- Worked on the logic to confirm when the final screen has been reached to finish and close dialog
+- Documented installation instructions in README
+- Visited project page on Meta to see next steps and prepare for upcoming meeting
+----------
+
 **19/11/2019**
 - Designed and implemented reference section for edit interface
 - Added logic to force user to select at least one section
