@@ -5,7 +5,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 - Re-visiting project requirements to decide nature of server-side architecture 
 - Conceptualizing the design structure of the backend service
 - Going through steps on setting up a tool account on ToolForge for scribe server tool
-- Setting up repository for server-side code.
+- Setting up repository for server-side code on local machine.
 
 ***Reads***
 [ToolForge Help Page](https://wikitech.wikimedia.org/wiki/Help:Toolforge)
