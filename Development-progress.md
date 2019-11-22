@@ -6,6 +6,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 - Conceptualizing the design structure of the backend service
 - Going through steps on setting up a tool account on ToolForge for scribe server tool
 - Setting up repository for server-side code on local machine.
+- Setting dialog height to height of device window. 
 
 ***Reads***
 [ToolForge Help Page](https://wikitech.wikimedia.org/wiki/Help:Toolforge)
