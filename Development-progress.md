@@ -7,9 +7,9 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 - Adding server side repository and committing initial changes
 - Building and testing initial DB ( can be accessed on tools db as database `s54219__scribe`).
 
-Resources visited
-** https://wikitech.wikimedia.org/wiki/Help:Toolforge/Database
-** https://wikitech.wikimedia.org/wiki/Help:Toolforge/My_first_Flask_OAuth_tool
+***Resources visited***
+- https://wikitech.wikimedia.org/wiki/Help:Toolforge/Database
+- https://wikitech.wikimedia.org/wiki/Help:Toolforge/My_first_Flask_OAuth_tool
 ------------
 
 **22/11/2019**
