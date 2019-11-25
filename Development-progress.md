@@ -2,7 +2,7 @@ Following the same style as [in here](https://github.com/dbpedia/extraction-fram
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code). 
 
 **25/11/2019**
-- Automate reference slider generation for edit section views
+- Automate reference slider generation for edit section views( with sample data )
 - Continue server-side structure design
 - Adding server side repository and committing initial changes
 - Building and testing initial DB. 
