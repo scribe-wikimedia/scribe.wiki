@@ -3,7 +3,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 
 **25/11/2019**
 - Automate reference slider generation for edit section views( with sample data )
-- Continue server-side structure design( now resides at this[repository](https://github.com/eugeneegbe/scribe-server) )
+- Continue server-side structure design( now resides at this [repository](https://github.com/eugeneegbe/scribe-server) )
 - Adding server side repository and committing initial changes
 - Building and testing initial DB ( can be accessed on tools db as database `s54219__scribe`).
 
