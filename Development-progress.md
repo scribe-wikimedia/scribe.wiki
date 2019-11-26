@@ -1,11 +1,20 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code). 
 
+**26/11/2019**
+- Test slider with data from local server
+- Implement reference suggestion with data from remote server (TF)
+  - Populate ToolsDB database with sample data
+  - Making call to scribe api to get data from client
+- Researching on Translations in VE gadgets
+- Implementing (test) translations on client gadget 
+
+
 **25/11/2019**
 - Automate reference slider generation for edit section views( with sample data )
 - Continue server-side structure design( now resides at this [repository](https://github.com/eugeneegbe/scribe-server) )
 - Adding server side repository and committing initial changes
-- Building and testing initial DB ( can be accessed on tools db as database `s54219__scribe`).
+- Building and testing initial DB ( can be accessed on tools db as database `s54219__scribe`)
 
 ***Resources visited***
 - https://wikitech.wikimedia.org/wiki/Help:Toolforge/Database
