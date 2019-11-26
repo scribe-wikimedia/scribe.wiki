@@ -10,6 +10,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 - Implementing (test) translations on client gadget
 
 ***Resources visited***
+[FLASK-CORS for allowing cross-site requests](https://flask-cors.readthedocs.io/en/latest/)
 [Example Gadget with Translation](https://en.wikipedia.org/wiki/User:%D7%A2%D7%A8%D7%9F/veReplace.js)
 -------------
 
