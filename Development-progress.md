@@ -7,8 +7,11 @@ Progress to be added at to the top of the list below. Feel free to add as many a
   - Populate ToolsDB database with sample data
   - Making call to scribe api to get data from client
 - Researching on Translations in VE gadgets
-- Implementing (test) translations on client gadget 
+- Implementing (test) translations on client gadget
 
+***Resources visited***
+[Example Gadget with Translation](https://en.wikipedia.org/wiki/User:%D7%A2%D7%A8%D7%9F/veReplace.js)
+-------------
 
 **25/11/2019**
 - Automate reference slider generation for edit section views( with sample data )
