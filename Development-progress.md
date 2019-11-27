@@ -1,6 +1,10 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code). 
 
+**27/11/2019**
+- Test Translation messages implementation on Gadget
+- Attempt section references generation for newly created article
+
 **26/11/2019**
 - Test slider with data from local server
 - Implement reference suggestion with data from remote server (TF)
