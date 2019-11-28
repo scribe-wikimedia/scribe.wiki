@@ -1,5 +1,10 @@
-### Thursday 28/11/2019 
+### Thursday 28/11/2019
+-  
+- How to make a user-script to a gadget
+- Testing it in a test Wikipedia
 
+
+ 
 ### Thursday 21/11/2019 
 
 - Database 
