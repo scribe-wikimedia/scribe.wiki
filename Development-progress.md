@@ -1,6 +1,11 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code). 
 
+**28/11/2019**
+- Complete translation string message implementation
+- Work on gadget reference selection by active section
+- Work on server reference suggestion by active section
+
 **27/11/2019**
 - Test Translation messages implementation on Gadget
 - Attempt section references generation for newly created article
