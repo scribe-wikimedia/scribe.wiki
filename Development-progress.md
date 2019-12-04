@@ -4,6 +4,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 **04/12/2019**
 * Go through Scribe interaction with VE discussion [T239443](https://phabricator.wikimedia.org/T239443)
 * Model next set of task on Workboard.
+* Get current section text under edit on gadget during section switch [T239850](https://phabricator.wikimedia.org/T239850)
 
 **02/12/2019**
 - Re-design database with new suggested schema on service
