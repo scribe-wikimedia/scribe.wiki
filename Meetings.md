@@ -1,8 +1,16 @@
-_### Thursday 5/12/2019_
+### Thursday 12/12/2019 [Later]
 
-_- Starting a test wiki and continuously update the gadget, ( we need contact with admins of the test Wikipedia)_
-_- _
+- done button implementation 
+- test wiki when we have a full test version 
 
+### Thursday 5/12/2019
+
+- Starting a test wiki and continuously update the gadget, ( we need contact with admins of the test Wikipedia)
+- one done button that previews in VE and then after clicking done you chose in sandbox or mainspace
+- Create a new article with "Test" to fire the gadget
+- getting the reference the blue button is clicked (look into proving it)
+- Contact Andy Mabbet for admin rights and/or installing the gadget
+ 
 ### Thursday 28/11/2019
 
 - How to make a user-script to a gadget
