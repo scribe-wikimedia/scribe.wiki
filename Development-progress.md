@@ -4,6 +4,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 **10/12/2019**
 - Re-visit VE hooks and gadgets pages to know how to add data to VE surface
 - Get data from Scribe gadget when 'Done' button is pressed
+- Add button to launch scribe from menu options on visual Editor
 
 **09/12/2019**
 - Complete reference picking in text editor by adding to cursor position
