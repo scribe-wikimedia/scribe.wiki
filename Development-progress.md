@@ -1,5 +1,10 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
-Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code). 
+Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
+
+**11/12/2019**
+- Get data from the edit sections when 'Done' is pressed
+- Add option to save to sandbox on done or writing to VE on 'Save'
+- Fix bug with selection of references
 
 **10/12/2019**
 - Re-visit VE hooks and gadgets pages to know how to add data to VE surface
