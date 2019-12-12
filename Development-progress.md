@@ -4,7 +4,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 **12/12/2019**
 - Complete option to save to sandbox by getting user action on prompt
 - Go through the linear data model of VE
-- Complete writing data on VE surface
+- Complete writing edit data on VE surface
 
 ***Resources visited***
 - https://www.mediawiki.org/wiki/OOUI/Windows/Simple_messages
