@@ -1,6 +1,15 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**12/12/2019**
+- Complete option to save to sandbox by getting user action on prompt
+- Go through the linear data model of VE 
+
+***Resources visited***
+- https://www.mediawiki.org/wiki/OOUI/Windows/Simple_messages
+- https://www.mediawiki.org/wiki/VisualEditor/API/Data_Model/Surface
+
+
 **11/12/2019**
 - Get data from the edit sections when 'Done' is pressed
 - Add option to save to sandbox on done or writing to VE on 'Save'
