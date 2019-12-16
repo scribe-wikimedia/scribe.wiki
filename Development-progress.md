@@ -3,6 +3,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 
 **16/12/2019**
 - Solve issue with surface text not saving on Visual editor pasted text from scribe
+- Test Saving page with sections with VE and Wikitext options.
 
 **12/12/2019**
 - Complete option to save to sandbox by getting user action on prompt
