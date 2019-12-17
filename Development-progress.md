@@ -1,6 +1,9 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**17/12/2019**
+- Saving draft of text to user's sandbox on refusal to publish immediately
+
 **16/12/2019**
 - Solve issue with surface text not saving on Visual editor pasted text from scribe
 - Test Saving page with sections with VE and Wikitext options.
