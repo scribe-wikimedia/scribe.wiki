@@ -1,7 +1,12 @@
-### Thursday 12/12/2019 [Later]
+### 
 
-- done button implementation 
-- test wiki when we have a full test version 
+### Tuesday 17/12/2019
+
+- Done button implementation, sandbox - page 
+- References click get it to work
+- The message of "Scribe is not supporting this article yet" 
+   - @how to know that this article is not in the database
+- Follow up with Chris Schilling about test wikipedia
 
 ### Thursday 5/12/2019
 
