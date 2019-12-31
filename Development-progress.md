@@ -1,6 +1,26 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**31/12/2019**
+- Continued with investigation of break lines for new model objects(every paragraph and template added appears in a new line)
+
+**30/12/2019**
+- Re-wrote failing implementation of writing data to VE model
+
+**27/12/2019**
+- Fix bugs with template citation not displaying columns
+- Research proper implementation of 'mwTransclusionInline' templates on VE 
+
+***Resources visited***
+- https://www.mediawiki.org/wiki/VisualEditor/Gadgets#Adding/modifying/removing_an_internal_link
+- https://codesearch.wmflabs.org/extensions/?q=type%3A%20%27%2FmwTransclusionInline%27&i=nope&files=&repos=
+
+**26/12/2019**
+- Completing template citation with model text on surface
+
+**23/12/2019**
+- Work on template citation insertion using VE surface model
+
 **20/12/2019**
 - Go through ProveIt gadget to find solution for template addition
 
