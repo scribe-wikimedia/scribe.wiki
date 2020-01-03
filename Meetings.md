@@ -1,5 +1,11 @@
-### 
-
+### Friday 03/1/2020
+- Eugene: citations in the page without footnotes (need to contact the VE fellows) 
+- Lucie: examples in Ar and Ca GLAMs are done and will be injected to the DB
+- Hady: Section structure code almost automated 
+- Lucie: request for an extension 
+- Hady & Lucie: write the report and inject articles to the database
+- 
+ 
 ### Tuesday 17/12/2019
 
 - Done button implementation, sandbox - page 
