@@ -1,6 +1,13 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**06/1/2020**
+- Follow up with conversation on citation on VE
+- Implement recent suggestion in adaptation to scribe
+
+***Resources visited***
+- https://phabricator.wikimedia.org/P10038
+
 **02/1/2020**
 - Visit Wikitech suggestions about reference citations on VE.
 
