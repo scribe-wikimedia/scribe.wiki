@@ -3,7 +3,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 
 **08/1/2020**
 - Build route to get reference info on server
-- Get reference info on client to build template code
+- Get reference info on client to build citation template
 
 **07/1/2020**
 - Install Extension:Cite 
