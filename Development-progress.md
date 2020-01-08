@@ -1,6 +1,15 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**08/1/2020**
+- Build route to get reference info on server
+- Get reference info on client to build template code
+
+**07/1/2020**
+- Install Extension:Cite 
+- Complete implementation of VE citation with scribe
+- Make and share demo video
+
 **06/1/2020**
 - Follow up with conversation on citation on VE
 - Implement recent suggestion in adaptation to scribe
