@@ -1,3 +1,8 @@
+### Thursday 9/1/2019
+- Lucie and hady injecting articles in the database
+- Eugene fixing refs template to include template attributes 
+- 
+- Mid term report is 27th Jan. 
 ### Friday 03/1/2020
 - Eugene: citations in the page without footnotes (need to contact the VE fellows) 
 - Lucie: examples in Ar and Ca GLAMs are done and will be injected to the DB
