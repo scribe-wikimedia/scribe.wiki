@@ -3,6 +3,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 
 **13/1/2020**
 - Tested Catalan use case on local server and fixed related bugs
+- Commence work on making access to scribe tool easier
 
 **10/1/2020**
 - Complete reference resource fetch and use on citation template
