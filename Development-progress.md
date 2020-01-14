@@ -1,9 +1,12 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**14/1/2020**
+- Complete adding scribe menu option to VE toolbar
+
 **13/1/2020**
 - Tested Catalan use case on local server and fixed related bugs
-- Commence work on making access to scribe tool easier
+- Commence work on making access to scribe tool easier(Adding tool to VE toolbar)
 
 **10/1/2020**
 - Complete reference resource fetch and use on citation template
