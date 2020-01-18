@@ -17,7 +17,21 @@
 - Lucie: request for an extension 
 - Hady & Lucie: write the report and inject articles to the database
 - 
- 
+
+### Thursday 09/12/2019
+Eugene: citations in VE:
+	- added the queries from the DB for the meta-information over the sources
+Hady installed MediaWiki with Scribe:
+	- Problems with versioning, getting a zipped version, for VE code etc. 
+	- More testing for Scribe so we can run it smoothly anywhere
+Lucie:
+	- Inject manually created references in DB
+	- Phabricator ticket: Labels that don't have a translation in target language, need translation for the DB article_name field
+
+- Translations of the buttons etc will follow content language, not userlanguage for now
+- Translation of the buttons etc --> most Gadget have the translations on the top of the file, so we will follow this standard
+- Gadget deployment: will need admin access to write some pages
+
 ### Tuesday 17/12/2019
 
 - Done button implementation, sandbox - page 
