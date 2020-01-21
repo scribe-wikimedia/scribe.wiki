@@ -1,6 +1,12 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**21/1/2020**
+- Add message for save dialog text
+- Fix common bugs related to references
+- Test references with server data
+- Produce demo videos
+
 **20/1/2020**
 - Fix problem on server-side with request blocked request by CORS
 - Complete reference reference collection for un-specified columns
