@@ -1,3 +1,11 @@
+### Wednesday 22/1/2020
+- Lucie and Hady: finish the draft and send
+- Eugene: debug test wiki
+  - Clicking the plus button doesn't work
+  - References templates don't render correctly
+  - section navigation halts 
+
+
 ### Thursday 16/1/2020
 - Show corresponding references with respect to each section 
 - Eugene: 2 videos one for Arabic and one for Catalan 
