@@ -4,6 +4,7 @@
   - Clicking the plus button doesn't work
   - References templates don't render correctly
   - section navigation halts 
+  - later on: add reference section automatically through scribe when done is clicked
 
 
 ### Thursday 16/1/2020
