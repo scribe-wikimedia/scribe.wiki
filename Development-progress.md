@@ -1,6 +1,9 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**24/1/2020**
+- Work on modifying the date format for the reference resource data
+
 **23/1/2020**
 - Complete reference not picking bug
 - Adding reference section on 'Done' from scribe
