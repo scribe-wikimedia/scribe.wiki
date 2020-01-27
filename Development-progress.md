@@ -3,6 +3,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 
 **24/1/2020**
 - Work on modifying the date format for the reference resource data
+- Adjust reference picker to fit mobile device sizes
 
 **23/1/2020**
 - Complete reference not picking bug
