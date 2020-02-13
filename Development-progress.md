@@ -1,6 +1,23 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**11/2/2020** - **13/2/2020**
+- complete implementation of mobile designs 
+- Test implementation on Test-Wiki
+- Generate test video for evaluation
+
+**10/2/2020** **11/2/2020**
+- complete re-design of interface to be mobile responsive
+- start implementation of mobile responsive screens
+
+**05/2/2020** - **07/2/2020**
+- Going through resources on Media Queries
+- Start re-designing styles for Scribe to be mobile responsive
+
+***Resources visited***
+- https://css-tricks.com/snippets/css/media-queries-for-standard-devices/
+- https://wpbuffs.com/responsive-media-queries/
+
 **24/1/2020**
 - Work on modifying the date format for the reference resource data
 - Adjust reference picker to fit mobile device sizes
