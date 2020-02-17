@@ -4,7 +4,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 **12/2/2020**
 - Fix doc strings in js module functions 
 - Add doc strings to non-documented functions 
-- Clean CSS file removing unused CSS rules and comments
+- Clean scribe.css file removing unused CSS rules and comments
 
 **12/2/2020** - **13/2/2020**
 - complete implementation of mobile designs 
