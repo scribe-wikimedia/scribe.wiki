@@ -1,7 +1,10 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
-**12/2/2020**
+**19/2/2020**
+- Add redirect to draft page(sandbox) after user chooses not to publish page
+
+**18/2/2020**
 - Fix doc strings in js module functions 
 - Add doc strings to non-documented functions 
 - Clean scribe.css file removing unused CSS rules and comments
