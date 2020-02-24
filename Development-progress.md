@@ -3,7 +3,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 
 **24/2/2020**
 - Review Issues on mobile cited out after tests on mobile devices
-- Double test mobile for Issues cited in task [https://phabricator.wikimedia.org/T245909](T245909)
+- Double test mobile for Issues cited in task [T245909](https://phabricator.wikimedia.org/T245909)
 
 **19/2/2020**
 - Add redirect to draft page(sandbox) after user chooses not to publish page
