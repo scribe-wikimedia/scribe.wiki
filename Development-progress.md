@@ -2,6 +2,7 @@ Following the same style as [in here](https://github.com/dbpedia/extraction-fram
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
 **26/2/2020**
+
 ***Work on enhancement of Reference suggestion box and menu for un-targeted devices***
 - Aligned reference suggestion box for un-targeted devices( google pixel and pixel 2X)
 - Added space fot reference title in reference suggestion box
