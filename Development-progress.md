@@ -8,6 +8,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 - Added space fot reference title in reference suggestion box
 - Modified display of reference text to show at least base url
 - Worked on scribe menu for un-targeted devices
+- Solved Remove "# proposed" from reference suggestion box [T246024](https://phabricator.wikimedia.org/T246024)
 
 **25/2/2020**
 - Go through slider to identify failure causes 
