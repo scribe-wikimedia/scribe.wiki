@@ -2,7 +2,11 @@ Following the same style as [in here](https://github.com/dbpedia/extraction-fram
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
 **02/03/2020**
-Enhancement of the reference suggestion box
+Re-implement Reference section box to fix all errors
+
+* Re-implemented reference and slider functionality
+* Re-implemented slider functionality
+* Fixed all bugs associated with slider not working
 
 **28/2/2020**
 - Investigating issues with slider( All it's implementation)
