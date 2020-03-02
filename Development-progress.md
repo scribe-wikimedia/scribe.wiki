@@ -1,6 +1,14 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**02/03/2020**
+Enhancement of the reference suggestion box
+
+* Aligned reference suggestion box for untargetted devices( google pixel and pixel 2X)
+* Added space fot reference title in reference suggestion box
+* Modified display of reference text to show at least base url
+* Worked on scribe menu for un-targetted devices
+
 **28/2/2020**
 - Investigating issues with slider( All it's implementation)
 
