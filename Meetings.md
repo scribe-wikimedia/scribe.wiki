@@ -1,3 +1,14 @@
+### Thursday 05/03/2020
+ - Hady: Close bugs of Eugene
+ - Eugene: has to cover more mobile devices for testing, design for mobile
+ - You can only edit Wikipedia articles, there is no way to create new articles. 
+ - Do they not show it because they don’t want people to spam? Because it’s not openly motivated 
+ - Visual editor is similar on mobile? 
+ - Replace the button scribe popup 
+ - Testing the RTL functionality and make it work on the test wiki
+ - Add the title from the database check if the databaset has a title field  
+ - Redisign the reference box to allow more text (phab. Ticket ) 
+
 ### Wednesday 22/1/2020
 - Lucie and Hady: finish the draft and send
 - Eugene: debug test wiki
