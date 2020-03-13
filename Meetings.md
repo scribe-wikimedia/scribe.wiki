@@ -1,3 +1,12 @@
+### Thursday 13/03
+ - prepare a document, about meeting with mobile team 
+ - add hover back to the text editor after clicking the + button. 
+ - add a phabricator ticket about the counter when the reference text is removed from scribe text editor.  
+ - Hady: close open tickets
+ - Mobile: how to implement for m.wikipedia.org
+ - set a meeting on tuesday 7pm, about mobile team meeting and what questions we are going to ask. 
+ - RTL: @hady will Amir to send the link for the RTL wikipedia.
+ - web scraping php scraping tool, custom tool.  
 ### Thursday 05/03/2020
  - Hady: Close bugs of Eugene
  - Eugene: has to cover more mobile devices for testing, design for mobile
