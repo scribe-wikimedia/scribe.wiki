@@ -1,6 +1,6 @@
 # WMF mobile team Meeting Preparation
 
-**Meeting: **
+**Meeting:**
 - Eugene make a short demo 
 - Upload a short video as backup 
 
