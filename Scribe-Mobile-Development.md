@@ -17,6 +17,8 @@ Technical Questions:
 - Is this a way to make gadgets portable from Mobile/Desktop? Do they know any gadgets similar to hours that work on mobile/desktop? 
  
 - Typical frameworks/methodology for user testing including platforms?
+- add slides from Wikimania Stockholm. 
 
 - Does the MobileFrontEnd(MF) extension provide the bulk of the mobile functionality which is seen while accessing test.m.wikipedia.org for example?
+
 - Does MF provide an entirely different site for mobile to deal with the same content on the Wikis?
