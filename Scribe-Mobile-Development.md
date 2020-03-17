@@ -1,4 +1,8 @@
 # WMF mobile team Meeting Preparation
+Meeting: 
+- Eugene make a short demo 
+- Upload a short video as backup 
+
 
 General Questions:
 
@@ -10,6 +14,8 @@ Technical Questions:
 |- YES - How to we get access to it - we use hooks such as `ve.activationComplete` for desktop?                                         
 |- NO - Does it imply re-implementing an application such as Scribe for the Mobile access?
 
+- Is this a way to make gadgets portable from Mobile/Desktop? Do they know any gadgets similar to hours that work on mobile/desktop? 
+ 
 - Typical frameworks/methodology for user testing including platforms.
 - Does the MobileFrontEnd(MF) extension provide the bulk of the mobile functionality which is seen while accessing test.m.wikipedia.org for example?
 - Does MF provide an entirely different site for mobile to deal with the same content on the Wikis?
