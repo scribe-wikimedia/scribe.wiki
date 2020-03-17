@@ -1,15 +1,14 @@
 # WMF mobile team Meeting Preparation
-Meeting: 
+
+**Meeting: **
 - Eugene make a short demo 
 - Upload a short video as backup 
 
-
-General Questions:
-
+**General Questions:**
 - You can only edit Wikipedia articles, there is no way to create new articles.
 - Do they not show it because they don’t want people to spam? Because it’s not openly motivated
 
-Technical Questions:
+**Technical Questions:**
 - Visual editor on desktop is similar on mobile?                                                                       
 |- YES - How to we get access to it - we use hooks such as `ve.activationComplete` for desktop?                                         
 |- NO - Does it imply re-implementing an application such as Scribe for the Mobile access?
