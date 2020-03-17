@@ -21,3 +21,6 @@
 - Does the MobileFrontEnd(MF) extension provide the bulk of the mobile functionality which is seen while accessing test.m.wikipedia.org for example?
 
 - Does MF provide an entirely different site for mobile to deal with the same content on the Wikis?
+
+- Replacing Gestures from Mobile/Desktop  adding Swipe ..etc 
+- What consideration they have in terms of space, is the current UI crowded?    
