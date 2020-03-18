@@ -4,6 +4,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 **18/03/2020**
 - Test different date formats for reference rendering
 - Fixed sample date format for front-end VE view
+- Fixed issue with space bar adding reference in the text editor space
 
 **17/03/2020**
 - Complete findings and formulate questions for mobile team
