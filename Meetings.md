@@ -1,3 +1,9 @@
+### Thursday 26/03
+ - 1st Eugene take a week to get back to us about how to activate the mobile interface
+ - Lists of red-links as an entry point to scribe. As article creation is not possible through search.
+ - Signing edit summaries with "Article created by scribe" 
+ - Collecting statistics when a user click "done". 
+
 ### Thursday 13/03
  - prepare a document, about meeting with mobile team 
  - add hover back to the text editor after clicking the + button. 
