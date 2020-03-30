@@ -3,6 +3,8 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 
 **27/03/2020** and **30/03/2020**
 - Re-installing Development environment and configuring with MobileFrontEnd Extension and VisualEditor in mobile mode
+- Experiment with the MobileFrontend extension and scribe Gadget
+- Clean code repository- removed un-used and commented code
 
 **25/03/2020**
 - Re-design Desktop version to use softer colors as proposed from the mobile design
