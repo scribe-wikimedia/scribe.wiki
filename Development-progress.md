@@ -1,6 +1,9 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**27/03/2020** and **30/03/2020**
+- Re-installing Development environment and configuring with MobileFrontEnd Extension and VisualEditor in mobile mode
+
 **25/03/2020**
 - Re-design Desktop version to use softer colors as proposed from the mobile design
 - Test recent design on various mobile devices
