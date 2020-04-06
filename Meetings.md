@@ -1,3 +1,10 @@
+### Monday 06/04
+ - Re-Install Media wiki 
+ - Mobile view doesn't allow loading of gadgets 
+ - Moving scribe gadget to an extension / extension to a module
+ - @Eugene: The date format: January 2, 2015
+ - Playing around until Thursday and plan ahead from Thursday. 
+
 ### Thursday 26/03
  - 1st Eugene take a week to get back to us about how to activate the mobile interface
  - Lists of red-links as an entry point to scribe. As article creation is not possible through search.
