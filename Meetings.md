@@ -1,3 +1,12 @@
+### Thursday 09/04
+ - Scribe works now as a Module in the mobile front end. 
+ - Extension vs Module (we stick for gadget for the moment)
+ - Eugene send me a video  of the demo to add in the monthly report 
+ - Lucie and Hady meeting to discuss injecting new references to Scribe
+ - Need for search for a new language to deploy to .
+ - Eugene assessing the a new scribe work flow as suggested https://phabricator.wikimedia.org/M299/1013/
+
+
 ### Monday 06/04
  - Re-Install Media wiki 
  - Mobile view doesn't allow loading of gadgets 
