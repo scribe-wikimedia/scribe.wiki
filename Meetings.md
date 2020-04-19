@@ -1,3 +1,7 @@
+### Sunday 19/04
+ - new mobile interface with the recommended flow from the WMF meeting.
+ - to see if possible how to make the new design on desktop as gadget
+
 ### Thursday 09/04
  - Scribe works now as a Module in the mobile front end. 
  - Extension vs Module (we stick for gadget for the moment)
