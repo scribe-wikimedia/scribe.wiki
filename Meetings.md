@@ -5,6 +5,7 @@
  - If there's extra time Eugene starts with the statistics 
  - Deploy to test wiki as a new gadget Scribe, v2. 
  - I'll check with lucie to add the new articles and the reply from the community.
+ - When Eugene get access to the test, Eugene will create a video with the desktop interface and then we send it to the WMF UX team asking for feedback. 
 
 ### Sunday 19/04
  - new mobile interface with the recommended flow from the WMF meeting.
