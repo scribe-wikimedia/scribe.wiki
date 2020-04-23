@@ -1,3 +1,10 @@
+### Thursday 23/04
+ - Demo for the interface 
+ - Take time to clean the code 
+ - If there's extra time Eugene starts with the statistics 
+ - Deploy to test wiki as a new gadget Scribe, v2. 
+ - I'll check with lucie to add the new articles and the reply from the community.
+
 ### Sunday 19/04
  - new mobile interface with the recommended flow from the WMF meeting.
  - to see if possible how to make the new design on desktop as gadget
