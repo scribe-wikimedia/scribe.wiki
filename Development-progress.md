@@ -1,6 +1,21 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**23/4/2020**
+- Solved common bugs on the desktop implementation:
+* Adding style for used section on interface
+* Clean source code for presentation during weekly meeting
+
+**17/4/2020** to **22/4/2020**
+- Complete confirmation of deployment of new desktop design
+
+**13/4/2020** to **17/4/2020**
+- Re-designing scribe desktop application from mobile design to work on VE surface 
+
+**7/4/2020** to **11/4/2020**
+- Development/Integration and testing scribe on mobile MF.
+- Compiling demo videos for design on mobile.
+
 **6/4/2020**
 - Going through MF extension to see exactly where to hook scribe for mobile.
 
