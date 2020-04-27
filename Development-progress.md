@@ -4,6 +4,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 **27/4/2020**
 - clean code for version-2 gadget
 - Add error message feedback when scribe server cannot be reached
+- Share new version-2 code on Github
 
 **23/4/2020**
 - Solved common bugs on the desktop implementation:
