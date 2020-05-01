@@ -1,10 +1,20 @@
+### Friday 01/05
+ - Chatting about labour day :smile_cat:
+ - Insert reference at the cursor position  
+ - References box is editable 
+ - Reference box on top vs on bottom (we keep it on the bottom)
+ - Collapse and show section suggestion box
+ - Cleaning the code / further coding the mobile interface
+ - Take time to clean the code and rest a bit
+ - If there's extra time Eugene starts with the statistics 
+ - @hadyelsahar Send the UX team/Pau the desktop and mobile videos
+ - Create a template for demos and recontact the communities 
+
 ### Thursday 23/04
  - Demo for the interface 
-
- - Take time to clean the code 
- - If there's extra time Eugene starts with the statistics 
  - Deploy to test wiki as a new gadget Scribe, v2. 
- - I'll check with lucie to add the new articles and the reply from the community.
+ - If there's extra time Eugene starts with the statistics 
+ - I'll check with Lucie to add the new articles and the reply from the community.
  - When Eugene get access to the test, Eugene will create a video with the desktop interface and then we send it to the WMF UX team asking for feedback. 
 
 ### Sunday 19/04
