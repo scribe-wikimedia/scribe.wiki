@@ -1,6 +1,9 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**6/5/2020**
+- Adding collapse/expand functionality to create more space on smaller devices
+
 **29/4/2020**
 - Commence polishing of mobile implementation for MF extension with scribe
 
