@@ -1,3 +1,23 @@
+
+
+
+### Thursday 07/05 
+Pau's recommendations:
+ - (lowest prior.) If it is possible to provide the Scribe mode as a mode that you can enable/disable anytime. 
+ - Adding context to the arrow, tool tip, Icon, text next to it without being too intrusive. 
+ - loading button after clicking on "new sections ?"
+ - Adding new line after insertion of each new section 
+ - Add space and capture cursor after each ref. suggestion
+ - insert ref. in the cursor position rather than the end of the document 
+ - Talk with Carolyn how to preview the URLs how to encourage the user to interact with it, how to display te domain credibility information.
+ - The "add" action can become "add again" if already present.
+ - I expected the left arrow to be disabled for the first reference, otherwise it seems there is one before it.
+Progress:
+ - Lucie working on Scribe on the Hackathon
+ - Eugene expand and collapse
+ - Eugene, will be mainly working on scribe in the hackathon and helping others
+ - Eugene GSoC started ! 
+
 ### Friday 01/05
  - Chatting about labour day :smile_cat:
  - Insert reference at the cursor position  
