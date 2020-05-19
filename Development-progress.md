@@ -2,6 +2,9 @@ Following the same style as [in here](https://github.com/dbpedia/extraction-fram
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
 **13/5/2020**
+- Implement 'ADD AGAIN' when suggested reference has been used
+
+**13/5/2020**
 - Complete implementation and thorough testing of progress bar
 - Adding new line after insertion of each new section
 
