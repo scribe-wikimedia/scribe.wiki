@@ -1,9 +1,17 @@
+### Thursday 22/05 
+ - @from past week: Talk with Carolyn how to preview the URLs how to encourage the user to interact with it, how to display the domain credibility information.
+ - How to get the current cursor position
+ - change Add -> Add again once clicked not after clicking right and left in the references box
+ - (lowest prior.) If it is possible to provide the Scribe mode as a mode that you can enable/disable anytime. 
 
-
+@lucie-@hady:
+ - look into Wikidata items from domains 
+@hady:
+ - prepare SQL query to inject the new references
+ - drop Carolyn an email.
 
 ### Thursday 07/05 
 Pau's recommendations:
- - (lowest prior.) If it is possible to provide the Scribe mode as a mode that you can enable/disable anytime. 
  - Adding context to the arrow, tool tip, Icon, text next to it without being too intrusive. 
  - loading button after clicking on "new sections ?"
  - Adding new line after insertion of each new section 
@@ -16,7 +24,7 @@ Progress:
  - Lucie working on Scribe on the Hackathon
  - Eugene expand and collapse
  - Eugene, will be mainly working on scribe in the hackathon and helping others
- - Eugene GSoC started ! 
+ - Eugene GSoC started! 
 
 ### Friday 01/05
  - Chatting about labour day :smile_cat:
