@@ -1,6 +1,12 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**22/5/2020** - **28/5/2020**
+- Design reference entry point for server
+- Design procedure for posting reference data to server
+- Implement client side post data to server
+- Implement server-side stats data processing
+
 **21/5/2020**
 - Submitted project code for suggested reference modification to Github
 - Fixed issue with underlining of 'prev' and 'next' links
