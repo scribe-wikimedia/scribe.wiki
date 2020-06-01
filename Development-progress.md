@@ -3,6 +3,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 
 **1/6/2020**
 - Write server side implementation of getting reference stats data
+- Test implemented routine for obtaining reference stats data
 
 **29/5/2020**
 - Deploy stats functionality on gadget-v2 and server-side TF
