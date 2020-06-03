@@ -3,6 +3,7 @@ Progress to be added at to the top of the list below. Feel free to add as many a
 
 **3/6/2020**
 - Solve issue with reference title not showing up on client side
+- Commence design of New reference insertion
 
 **1/6/2020**
 - Write server side implementation of getting reference stats data
