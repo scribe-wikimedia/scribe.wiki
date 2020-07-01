@@ -1,3 +1,12 @@
+### Wednesday 1/07/2020
+
+- [ ] add the new all references to the references table export. 
+[Arabic](https://github.com/scribe-wikimedia/research/blob/master/references/wikidata-glam/arabic/bing-all-ar-references.json) [Catalan](https://github.com/scribe-wikimedia/research/blob/master/references/wikidata-glam/catalan/bing-all-ca-references.json)
+- [ ] check that new articles with new references are working on the test wiki 
+- [ ] take the domain information files [Domain information files](https://github.com/scribe-wikimedia/research/tree/master/references/credibility) convert them to tables and add them to the DB. 
+- [ ] give a function(url) -> retrieve the information about the domain from the url and add this the reference and send to the front end. 
+- [ ] we discuss how to display the domain credibility information. 
+
 ### Thursday 22/05 
  - @from past week: Talk with Carolyn how to preview the URLs how to encourage the user to interact with it, how to display the domain credibility information.
  - How to get the current cursor position
