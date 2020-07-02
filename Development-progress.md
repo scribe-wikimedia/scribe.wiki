@@ -1,6 +1,17 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**2/7/2020**
+- Modelling Domain scoring db table
+- Designing domain data import function
+
+**4/6/2020** - **25/6/2020**
+- Restructuring server database and api
+- Importing new article data
+- Importing new section data
+- Importing new reference data
+- Fixing bugs related to importing data
+
 **3/6/2020**
 - Solve issue with reference title not showing up on client side
 - Commence design of New reference insertion
