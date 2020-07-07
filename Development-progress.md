@@ -1,6 +1,9 @@
 Following the same style as [in here](https://github.com/dbpedia/extraction-framework/wiki/GSOC2013_Progress_Hady-Elsahar). This page is to track development progress.
 Progress to be added at to the top of the list below. Feel free to add as many annotations as possible (screenshots refs and links to issues and code).
 
+**7/7/2020**
+- Convert date from server for references to follow pattern
+
 **6/7/2020**
 - Solve issues with reference templates picking same reference data
 - Test Scribe front-end with provided red links
