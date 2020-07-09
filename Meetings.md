@@ -1,5 +1,21 @@
 ### Wednesday 1/07/2020
 
+collect domain information:
+```
+Brazil library --> reference table --> all refs about brazil  -- > for each ref trim using function --> (cnn.com lang=ca)--> go to domain table --> domain=cnn.com & lang=ca ---> credibility score for each reference --> return this to the front end.
+```
+- [ ] drop en_title  from the domain table 
+- [ ] add domain language into the domain table 
+
+
+Redlinks: 
+- [ ] lucie will fix the wikis
+- [ ] eugene fix the title , query references using wd_q_id 
+
+
+
+### Wednesday 1/07/2020
+
 - [ ] add the new all references to the references table export. 
 [Arabic](https://github.com/scribe-wikimedia/research/blob/master/references/wikidata-glam/arabic/bing-all-ar-references.json) [Catalan](https://github.com/scribe-wikimedia/research/blob/master/references/wikidata-glam/catalan/bing-all-ca-references.json)
 - [ ] check that new articles with new references are working on the test wiki 
