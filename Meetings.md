@@ -1,4 +1,4 @@
-### Wednesday 1/07/2020
+### Wednesday 15/07/2020
 
 collect domain information:
 ```
