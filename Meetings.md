@@ -1,3 +1,6 @@
+### Monday 27/07/2020
+[] add the references missing or empty title issue on phabricator
+[] clean the code and write a guideline for deployment
 ### Wednesday 15/07/2020
 
 collect domain information:
